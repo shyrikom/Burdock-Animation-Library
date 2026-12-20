@@ -1,25 +1,28 @@
-# Animation Library
+# Burdock Animation Library (BAL)
 
-Каталог 3D-анимаций для Windows. Добавьте папки со своими файлами, чтобы искать клипы по названию и тегам и смотреть движение прямо в каталоге.
+<img src="assets/bal.svg" width="96" height="96" alt="BAL app icon">
 
-**[⬇ Скачать для Windows x64 (ZIP, около 420 МиБ)](https://github.com/shyrikom/AnimationLibrary/releases/latest/download/AnimationLibrary-Windows-x64.zip)** · [Все версии](https://github.com/shyrikom/AnimationLibrary/releases) · [English](#english)
+Каталог 3D-анимаций для Windows от **Burdock**. Подключайте папки с FBX и поддерживаемыми UAsset, ищите клипы по тегам и просматривайте движение на манекене.
 
-## Как начать
+**[Скачать BAL для Windows x64](https://github.com/shyrikom/Burdock-Animation-Library/releases/latest/download/BAL-Windows-x64.zip)** · [Все версии](https://github.com/shyrikom/Burdock-Animation-Library/releases) · [English](#english)
 
-1. Скачайте ZIP из релиза (не архив `Source code`) и распакуйте его целиком.
-2. Запустите `AnimationLibrary.exe` из распакованной папки. Переносить один `.exe` отдельно не нужно.
-3. Добавьте папку с FBX или целый Unreal-пак вместе с файлами Skeleton. Выберите клип: первое превью создаётся и кэшируется локально.
+## Быстрый старт
 
-- **FBX:** просмотр на манекене; Blender и FFmpeg для превью входят в комплект.
-- **UAsset:** поддерживаются некоторые редакторские `AnimSequence`. Не все версии Unreal и не все типы паков поддерживаются. Превью показывает движение, а не материалы или оригинальную модель.
-- **Бета:** приложение не подписано, поэтому Windows может показать предупреждение. SHA-256 доступна в релизе. Архив содержит программу, а не набор анимаций.
+1. Распакуйте ZIP из релиза целиком, запустите `BAL.exe`.
+2. Подключите папку с FBX или целый Unreal-пак вместе со Skeleton.
+3. Выберите клип. FBX-превью создаётся по кнопке, поддерживаемый UAsset подготавливается при выборе.
+4. Ищите по действиям, тегам и папкам. Для русского интерфейса выберите Language → Русский.
 
-Об ошибках можно написать в [Issues](https://github.com/shyrikom/AnimationLibrary/issues/new). Укажите версию Windows, формат файла и что произошло; рабочие ассеты и приватные пути прикладывать не нужно.
+Программа работает локально. Blender, FFmpeg и читатель UAsset включены в комплект. Поддерживаются некоторые редакторские AnimSequence; совместимость зависит от версии и содержимого пакета. Превью отображает движение на манекене. Это бета без цифровой подписи; контрольная сумма SHA-256 приложена к релизу.
+
+Об ошибках пишите в [Issues](https://github.com/shyrikom/Burdock-Animation-Library/issues/new). Укажите версию BAL, Windows, формат файла и шаги воспроизведения проблемы.
 
 ## English
 
-Browse, tag, and preview your 3D animation files locally on Windows.
+**Burdock Animation Library (BAL)** is a local Windows browser for 3D animations. Organize files by folder, action, tags and skeleton type, and preview motion on a mannequin.
 
-**[⬇ Download for Windows x64 (~420 MiB ZIP)](https://github.com/shyrikom/AnimationLibrary/releases/latest/download/AnimationLibrary-Windows-x64.zip)** · [All versions](https://github.com/shyrikom/AnimationLibrary/releases)
+**[Download BAL for Windows x64](https://github.com/shyrikom/Burdock-Animation-Library/releases/latest/download/BAL-Windows-x64.zip)**
 
-Extract the entire ZIP and run `AnimationLibrary.exe`. Add an FBX folder or a complete Unreal pack with its Skeleton assets, then select a clip to generate a local preview. The preview shows motion on a mannequin, not the original textured character. Only some editor-format `AnimSequence` UAssets are supported. This is an unsigned beta; the release includes a SHA-256 checksum. No animation files are included.
+Extract the entire ZIP and run `BAL.exe`. Add an FBX folder or a complete Unreal pack with its Skeleton assets. The bundled preview generator, FFmpeg and UAsset reader require no separate installation. Supported UAssets include selected editor-format AnimSequence assets; other engine versions or file formats may require additional support.
+
+This is an unsigned public beta. The release includes the SHA-256 checksum and first-run guides in English and Russian. Your own animation files are added locally.
