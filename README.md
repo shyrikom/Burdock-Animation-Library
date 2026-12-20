@@ -1,14 +1,16 @@
-# Burdock Animation Library (BAL)
+# Animation Library
 
-<img src="assets/bal.svg" width="96" height="96" alt="BAL app icon">
+*by Burdock*
+
+<img src="assets/bal.svg" width="96" height="96" alt="Animation Library icon">
 
 Каталог 3D-анимаций для Windows от **Burdock**. Подключайте папки с FBX и поддерживаемыми UAsset, ищите клипы по тегам и просматривайте движение на манекене.
 
-**[Скачать BAL для Windows x64](https://github.com/shyrikom/Burdock-Animation-Library/releases/latest/download/BAL-Windows-x64.zip)** · [Все версии](https://github.com/shyrikom/Burdock-Animation-Library/releases) · [English](#english)
+**[Скачать Animation Library для Windows x64](https://github.com/shyrikom/Burdock-Animation-Library/releases/latest/download/BAL-Windows-x64.zip)** · [Все версии](https://github.com/shyrikom/Burdock-Animation-Library/releases) · [English](#english)
 
 ## Быстрый старт
 
-1. Распакуйте ZIP из релиза целиком, запустите `BAL.exe`.
+1. Распакуйте ZIP из релиза целиком, запустите `AnimationLibrary.exe`.
 2. Подключите папку с FBX или целый Unreal-пак вместе со Skeleton.
 3. Выберите клип. FBX-превью создаётся по кнопке, поддерживаемый UAsset подготавливается при выборе.
 4. Ищите по действиям, тегам и папкам. Для русского интерфейса выберите Language → Русский.
@@ -19,10 +21,10 @@
 
 ## English
 
-**Burdock Animation Library (BAL)** is a local Windows browser for 3D animations. Organize files by folder, action, tags and skeleton type, and preview motion on a mannequin.
+**Animation Library** is a local Windows browser for 3D animations. Organize files by folder, action, tags and skeleton type, and preview motion on a mannequin.
 
-**[Download BAL for Windows x64](https://github.com/shyrikom/Burdock-Animation-Library/releases/latest/download/BAL-Windows-x64.zip)**
+**[Download Animation Library for Windows x64](https://github.com/shyrikom/Burdock-Animation-Library/releases/latest/download/BAL-Windows-x64.zip)**
 
-Extract the entire ZIP and run `BAL.exe`. Add an FBX folder or a complete Unreal pack with its Skeleton assets. The bundled preview generator, FFmpeg and UAsset reader require no separate installation. Supported UAssets include selected editor-format AnimSequence assets; other engine versions or file formats may require additional support.
+Extract the entire ZIP and run `AnimationLibrary.exe`. Add an FBX folder or a complete Unreal pack with its Skeleton assets. The bundled preview generator, FFmpeg and UAsset reader require no separate installation. Supported UAssets include selected editor-format AnimSequence assets; other engine versions or file formats may require additional support.
 
 This is an unsigned public beta. The release includes the SHA-256 checksum and first-run guides in English and Russian. Your own animation files are added locally.
