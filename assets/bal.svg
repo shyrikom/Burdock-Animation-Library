@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
   <rect x="4" y="4" width="248" height="248" rx="47" fill="#1d1e23"/>
   <g fill="#1d1e23" stroke="#fff3dc" stroke-width="10" stroke-linejoin="round">
-    <rect x="78" y="40" width="144" height="120" rx="12"/>
-    <rect x="60" y="58" width="144" height="120" rx="12"/>
-    <rect x="34" y="80" width="152" height="133" rx="12"/>
+    <rect x="64" y="34" width="160" height="139" rx="15"/>
+    <rect x="45" y="54" width="160" height="139" rx="15"/>
+    <rect x="26" y="74" width="160" height="139" rx="15"/>
   </g>
-  <g>
-    <path d="M78 108Q114 111 156 145Q113 132 78 108Z" fill="#f36f9c"/>
-    <path d="M75 133Q113 117 156 145Q113 148 75 133Z" fill="#fff3dc"/>
-    <path d="M75 157Q113 135 156 145Q113 170 75 157Z" fill="#fff3dc"/>
-    <path d="M78 181Q115 167 156 145Q115 181 78 181Z" fill="#fff3dc"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="13">
+    <path d="M110 128L82 147 90 124" stroke="#f36f9c"/>
+    <path d="M106 152L138 164 127 192" stroke="#f36f9c"/>
+    <path d="M112 124L106 152 88 178 65 190" stroke="#fff3dc"/>
+    <path d="M112 124L137 141 155 124" stroke="#fff3dc"/>
   </g>
+  <circle cx="124" cy="105" r="13" fill="#fff3dc"/>
 </svg>
