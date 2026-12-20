@@ -4,9 +4,11 @@
 
 <img src="assets/bal.svg" width="96" height="96" alt="Animation Library icon">
 
-Каталог 3D-анимаций для Windows от **Burdock**. Подключайте папки с FBX и поддерживаемыми UAsset, ищите клипы по тегам и просматривайте движение на манекене.
+**Быстро найдите анимацию для синематика или игры.** Подключите папки с FBX или Unreal UAsset, отфильтруйте клипы по действию или тегу и посмотрите движение на манекене. Открывать 3D-редактор или игровой движок не нужно.
 
 **[Скачать Animation Library для Windows x64](https://github.com/shyrikom/Burdock-Animation-Library/releases/latest/download/BAL-Windows-x64.zip)** · [Все версии](https://github.com/shyrikom/Burdock-Animation-Library/releases) · [English](#english)
+
+![Animation Library: поиск клипа и предпросмотр движения](assets/quick-start.png)
 
 ## Быстрый старт
 
@@ -21,10 +23,17 @@
 
 ## English
 
-**Animation Library** is a local Windows browser for 3D animations. Organize files by folder, action, tags and skeleton type, and preview motion on a mannequin.
+**Find the right animation for your cinematic or game.** Add your FBX or Unreal UAsset folders, filter clips by action or tag, and preview motion on a mannequin without launching a 3D app or game engine.
 
 **[Download Animation Library for Windows x64](https://github.com/shyrikom/Burdock-Animation-Library/releases/latest/download/BAL-Windows-x64.zip)**
 
-Extract the entire ZIP and run `AnimationLibrary.exe`. Add an FBX folder or a complete Unreal pack with its Skeleton assets. The bundled preview generator, FFmpeg and UAsset reader require no separate installation. Supported UAssets include selected editor-format AnimSequence assets; other engine versions or file formats may require additional support.
+## Quick start
 
-This is an unsigned public beta. The release includes the SHA-256 checksum and first-run guides in English and Russian. Your own animation files are added locally.
+1. Extract the entire ZIP and run `AnimationLibrary.exe`.
+2. Click **+ Connect folder…**. Choose an FBX folder or a complete Unreal pack that includes its Skeleton assets.
+3. Search by name, action or tag and select a clip.
+4. Click **Create preview** for FBX. For supported UAsset animations, selecting the clip prepares its preview.
+
+The bundled preview generator, FFmpeg and UAsset reader require no separate installation. Unreal compatibility depends on the engine version and package contents.
+
+This is an unsigned public beta. The release includes the SHA-256 checksum and first-run guides in English and Russian. Your animation files stay local. If a file does not open or a preview looks wrong, [report it in Issues](https://github.com/shyrikom/Burdock-Animation-Library/issues/new) with the app version, file format and steps to reproduce.
