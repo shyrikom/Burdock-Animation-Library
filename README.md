@@ -37,3 +37,10 @@
 The bundled preview generator, FFmpeg and UAsset reader require no separate installation. Unreal compatibility depends on the engine version and package contents.
 
 This is an unsigned public beta. The release includes the SHA-256 checksum and first-run guides in English and Russian. Your animation files stay local. If a file does not open or a preview looks wrong, [report it in Issues](https://github.com/shyrikom/Burdock-Animation-Library/issues/new) with the app version, file format and steps to reproduce.
+
+
+## Updates and community
+
+Animation Library checks GitHub releases on startup. Use the Check for updates button to download, verify and install the latest version without extracting it manually. Install version 0.23.0 once to enable future in-app updates.
+
+Telegram: [Burdock](https://t.me/alexandr_repyakhov)
